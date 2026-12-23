@@ -3,7 +3,6 @@ import Nihilith from '../../assets/nihilith.png';
 import Arcaea from '../../assets/Arcaea.png';
 import Phigros from '../../assets/Phigros.webp';
 import Milthm from '../../assets/Milthm.webp';
-import ParadigmReboot from '../../assets/ParadigmReboot.png';
 
 export const About = () => {
     return (
@@ -151,15 +150,6 @@ export const About = () => {
                                 </a>
                             </div>
 
-                            <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4">
-                                <div className="md:w-3/4 space-y-2">
-                                    <h4><strong>Paradigm: Reboot</strong> - 06/2025</h4>
-                                    <li>First 16+ AD (Cybernetic Vampire [MSV]) - 09/2025</li>
-                                </div>
-                                <a href="https://paradigmreboot.fandom.com/wiki/Paradigm:_Reboot_Wiki" target="_blank" rel="noopener noreferrer" className="md:w-1/4 block">
-                                    <img src={ParadigmReboot} alt="Paradigm: Reboot" className="w-full rounded-xl shadow-md object-cover max-h-40 transition-all hover:shadow-[0_8px_24px_rgba(6,182,212,0.7)]" />
-                                </a>
-                            </div>
                         </div>
                     </div>
 
